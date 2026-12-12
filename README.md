@@ -35,3 +35,16 @@ Sistem Kasir Minimarket merupakan aplikasi berbasis PHP untuk mengelola transaks
 - hapus.php
 - reset.php
 - style.css
+git add README.md
+git commit -m "Add project documentation"
+git push
+
+## Konsep Object Oriented Programming (OOP)
+
+Aplikasi ini menerapkan konsep OOP melalui class Kasir.
+
+- Class: Kasir
+- Object: $barang
+- Property: namaBarang, harga, jumlah
+- Method: hitungSubtotal(), hitungDiskon(), hitungTotal()
+- Encapsulation: Menggunakan property private dan method getter.
