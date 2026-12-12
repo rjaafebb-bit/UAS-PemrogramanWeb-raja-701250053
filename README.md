@@ -1,0 +1,37 @@
+
+# Sistem Kasir Minimarket
+
+Project UAS Pemrograman Web.
+
+## Deskripsi
+Sistem Kasir Minimarket merupakan aplikasi berbasis PHP untuk mengelola transaksi penjualan barang.
+
+## Fitur Aplikasi
+- Input data barang.
+- Menghitung subtotal belanja.
+- Menghitung diskon otomatis 10%.
+- Menghitung total pembayaran.
+- Menampilkan daftar belanja.
+- Menghapus transaksi.
+- Validasi input barang.
+
+## Teknologi
+- PHP
+- HTML
+- CSS
+- XAMPP
+
+## Cara Menjalankan
+1. Aktifkan Apache pada XAMPP.
+2. Simpan folder proyek di htdocs.
+3. Buka browser.
+4. Akses http://localhost/kasir-minimarket/
+
+## Struktur File
+- index.php
+- Kasir.php
+- proses.php
+- daftar.php
+- hapus.php
+- reset.php
+- style.css
