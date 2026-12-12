@@ -1,0 +1,479 @@
+
+/* =================================
+   TEMA PREMIUM - SISTEM KASIR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e8eef8, #f4f7fc);
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 35px 18px;
+}
+
+/* CONTAINER UTAMA */
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.09);
+    border: 1px solid #e8edf5;
+}
+
+/* JUDUL */
+h1, h2 {
+    color: #142b4a;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+.deskripsi {
+    text-align: center;
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+p {
+    line-height: 1.7;
+    color: #526176;
+}
+
+/* FORM */
+form {
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #263b59;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dce4ef;
+    border-radius: 10px;
+    background: #f8faff;
+    font-size: 14px;
+    color: #263b59;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #3978e8;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(57, 120, 232, 0.12);
+}
+
+/* TOMBOL */
+button, .tombol {
+    display: inline-block;
+    padding: 14px 22px;
+    margin-top: 23px;
+    background: linear-gradient(135deg, #2457c5, #397deb);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.2);
+}
+
+button {
+    width: 100%;
+}
+
+button:hover, .tombol:hover {
+    background: linear-gradient(135deg, #193f9d, #2563c9);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+/* TABEL TRANSAKSI */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #172f50;
+    color: white;
+    padding: 16px 12px;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+td {
+    padding: 14px 12px;
+    text-align: center;
+    border-bottom: 1px solid #edf1f7;
+    font-size: 13px;
+    color: #46566d;
+}
+
+tr:nth-child(even) {
+    background: #f7f9fd;
+}
+
+tr:hover {
+    background: #edf4ff;
+}
+
+/* TOMBOL HAPUS */
+.hapus {
+    display: inline-block;
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 9px 13px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hapus:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* TOTAL PEMBAYARAN */
+.total {
+    background: linear-gradient(135deg, #edf4ff, #f5f8ff);
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce8fc;
+    text-align: right;
+}
+
+.total p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+.total h3 {
+    color: #1d55b7;
+    font-size: 21px;
+    margin-top: 15px;
+}
+
+/* DATA KOSONG */
+.kosong {
+    text-align: center;
+    padding: 45px 20px;
+    color: #8795a9;
+    background: #f8faff;
+    border-radius: 12px;
+}
+
+/* LINK UMUM */
+a {
+    transition: 0.3s;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 22px 16px;
+        margin: 15px auto;
+        border-radius: 13px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    button, .tombol {
+        width: 100%;
+        text-align: center;
+    }
+
+    .total h3 {
+        font-size: 17px;
+    }
+}
+
+/* =================================
+   PERAPIAN HALAMAN DAFTAR BELANJA
+================================= */
+
+.daftar-container {
+    max-width: 1250px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.judul-daftar {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.judul-daftar h1 {
+    margin-top: 10px;
+}
+
+.label-kecil {
+    display: inline-block;
+    background: #e8f0ff;
+    color: #2457c5;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.judul-daftar p {
+    color: #8190a5;
+    font-size: 14px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid #e5eaf2;
+}
+
+.tabel-kasir {
+    width: 100%;
+    min-width: 900px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.tabel-kasir th,
+.tabel-kasir td {
+    padding: 13px 9px;
+    text-align: center;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    font-size: 12px;
+}
+
+.tabel-kasir th {
+    background: #172f50;
+    color: white;
+}
+
+.tabel-kasir th:nth-child(1) { width: 5%; }
+.tabel-kasir th:nth-child(2) { width: 14%; }
+.tabel-kasir th:nth-child(3) { width: 12%; }
+.tabel-kasir th:nth-child(4) { width: 12%; }
+.tabel-kasir th:nth-child(5) { width: 7%; }
+.tabel-kasir th:nth-child(6) { width: 13%; }
+.tabel-kasir th:nth-child(7) { width: 11%; }
+.tabel-kasir th:nth-child(8) { width: 14%; }
+.tabel-kasir th:nth-child(9) { width: 12%; }
+
+.nama-barang {
+    font-weight: bold;
+    color: #263b59;
+}
+
+.kolom-total {
+    font-weight: bold;
+    color: #2457c5;
+}
+
+.ringkasan {
+    max-width: 450px;
+    margin: 25px 0 0 auto;
+    padding: 23px;
+    background: #f5f8ff;
+    border: 1px solid #e0eaff;
+    border-radius: 12px;
+}
+
+.ringkasan-baris {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.ringkasan-baris strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.garis {
+    border-top: 1px solid #d7e2f3;
+    margin: 17px 0;
+}
+
+.pembayaran {
+    color: #1749a3;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.aksi-daftar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.aksi-daftar .tombol {
+    margin-top: 0;
+    width: auto;
+}
+
+.tombol-reset {
+    display: inline-block;
+    padding: 14px 20px;
+    border-radius: 10px;
+    background: #fee2e2;
+    color: #b91c1c;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tombol-reset:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.footer-kasir {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #edf1f7;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .daftar-container {
+        padding: 18px 12px;
+    }
+
+    .ringkasan {
+        width: 100%;
+    }
+
+    .ringkasan-baris {
+        font-size: 12px;
+    }
+
+    .pembayaran {
+        font-size: 14px;
+    }
+}
+
+/* HALAMAN HASIL TRANSAKSI */
+
+.hasil-container {
+    max-width: 650px;
+}
+
+.detail-transaksi {
+    background: #f7f9fd;
+    padding: 25px;
+    border: 1px solid #e5eaf2;
+    border-radius: 12px;
+}
+
+.detail-baris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e7edf5;
+    font-size: 14px;
+}
+
+.detail-baris span {
+    color: #718096;
+}
+
+.detail-baris strong {
+    color: #263b59;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.total-transaksi {
+    margin-top: 20px;
+    padding: 20px;
+    background: #e8f0ff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.total-transaksi span {
+    color: #2457c5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.total-transaksi h2 {
+    color: #1749a3;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .detail-transaksi {
+        padding: 15px;
+    }
+
+    .detail-baris {
+        font-size: 12px;
+    }
+}
