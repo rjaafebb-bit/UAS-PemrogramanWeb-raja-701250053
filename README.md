@@ -48,3 +48,11 @@ Aplikasi ini menerapkan konsep OOP melalui class Kasir.
 - Property: namaBarang, harga, jumlah
 - Method: hitungSubtotal(), hitungDiskon(), hitungTotal()
 - Encapsulation: Menggunakan property private dan method getter.
+## Logika Program
+
+Aplikasi menggunakan beberapa struktur kontrol:
+
+1. If-else untuk menentukan diskon 10% jika subtotal minimal Rp100.000.
+2. Switch-case untuk menentukan kategori barang.
+3. Foreach untuk menampilkan daftar transaksi dan menghitung total belanja.
+4. Validasi input untuk memastikan nama, harga, jumlah, dan kategori barang benar.
