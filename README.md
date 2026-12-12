@@ -55,4 +55,12 @@ Aplikasi menggunakan beberapa struktur kontrol:
 1. If-else untuk menentukan diskon 10% jika subtotal minimal Rp100.000.
 2. Switch-case untuk menentukan kategori barang.
 3. Foreach untuk menampilkan daftar transaksi dan menghitung total belanja.
-4. Validasi input untuk memastikan nama, harga, jumlah, dan kategori barang benar.
+4. Validasi input untuk memastikan nama, harga, jumlah, dan kategori barang benar.git add README.md
+git commit -m "Document program logic and validation"
+git push
+## Aturan Perhitungan Transaksi
+
+- Subtotal dihitung dari harga barang dikalikan jumlah barang.
+- Jika subtotal mencapai Rp100.000 atau lebih, pelanggan mendapatkan diskon 10%.
+- Jika subtotal kurang dari Rp100.000, tidak mendapatkan diskon.
+- Total pembayaran dihitung dari subtotal dikurangi diskon.
