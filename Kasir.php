@@ -4,7 +4,6 @@
 // CLASS KASIR
 class Kasir {
 
-    // PROPERTY (ENCAPSULATION)
     private $namaBarang;
     private $harga;
     private $jumlah;
